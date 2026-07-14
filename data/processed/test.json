@@ -1,0 +1,843 @@
+[
+  {
+    "text": "Sweetheart Neckline Chiffon gown in Sage featuring puff sleeve and ankle length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 19,
+        "label": "NECKLINE",
+        "text": "Sweetheart Neckline"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "label": "COLOR",
+        "text": "Sage"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "label": "LENGTH",
+        "text": "ankle length"
+      }
+    ]
+  },
+  {
+    "text": "One Shoulder Silk gown in Lavender featuring short sleeve and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "NECKLINE",
+        "text": "One Shoulder"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "label": "COLOR",
+        "text": "Lavender"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 62,
+        "end": 73,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Silver cocktail dress with column silhouette and sequined",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "COLOR",
+        "text": "Silver"
+      },
+      {
+        "start": 19,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 61,
+        "end": 69,
+        "label": "EMBELLISHMENT",
+        "text": "sequined"
+      }
+    ]
+  },
+  {
+    "text": "Cold Shoulder Sleeve Coral party dress with sheath silhouette and scalloped hem",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Cold Shoulder Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "label": "COLOR",
+        "text": "Coral"
+      },
+      {
+        "start": 27,
+        "end": 38,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 66,
+        "end": 79,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Short Sleeve Jersey mermaid party dress with beaded waist detail in Silver",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "SLEEVE",
+        "text": "Short Sleeve"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      },
+      {
+        "start": 28,
+        "end": 39,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "label": "EMBELLISHMENT",
+        "text": "beaded waist"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "label": "COLOR",
+        "text": "Silver"
+      }
+    ]
+  },
+  {
+    "text": "Square Neckline Crepe gown in Red featuring bishop sleeve and floor length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "NECKLINE",
+        "text": "Square Neckline"
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 30,
+        "end": 33,
+        "label": "COLOR",
+        "text": "Red"
+      },
+      {
+        "start": 44,
+        "end": 57,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "label": "LENGTH",
+        "text": "floor length"
+      }
+    ]
+  },
+  {
+    "text": "Strapless Neckline Lace gown in Mauve featuring sleeveless and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 18,
+        "label": "NECKLINE",
+        "text": "Strapless Neckline"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "label": "COLOR",
+        "text": "Mauve"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Bishop Sleeve Gold cocktail dress with ball gown silhouette and beaded",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "SLEEVE",
+        "text": "Bishop Sleeve"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "label": "COLOR",
+        "text": "Gold"
+      },
+      {
+        "start": 19,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 64,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      }
+    ]
+  },
+  {
+    "text": "Pleated wrap cocktail dress featuring a off shoulder and long sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "EMBELLISHMENT",
+        "text": "Pleated"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 13,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 40,
+        "end": 52,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Cold Shoulder Sleeve Emerald prom gown with empire silhouette and beaded",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Cold Shoulder Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      }
+    ]
+  },
+  {
+    "text": "Pleated ball gown bridesmaid dress featuring a one shoulder and short sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "EMBELLISHMENT",
+        "text": "Pleated"
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 18,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "label": "NECKLINE",
+        "text": "one shoulder"
+      },
+      {
+        "start": 64,
+        "end": 76,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Bell Sleeve Sequin fit and flare cocktail dress with corset bodice detail in Black",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Bell Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "Sequin"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "label": "SILHOUETTE",
+        "text": "fit and flare"
+      },
+      {
+        "start": 33,
+        "end": 47,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "label": "COLOR",
+        "text": "Black"
+      }
+    ]
+  },
+  {
+    "text": "Ankle Length shift bridesmaid dress in jersey with square neckline and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Ankle Length"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 19,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 71,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Simple shift maxi dress featuring a off shoulder and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 7,
+        "end": 12,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 53,
+        "end": 73,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Scalloped Hem column cocktail dress featuring a boat neckline and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "EMBELLISHMENT",
+        "text": "Scalloped Hem"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 48,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 66,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Cold Shoulder Sleeve Mauve evening gown with trumpet silhouette and pleated",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Cold Shoulder Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "label": "COLOR",
+        "text": "Mauve"
+      },
+      {
+        "start": 27,
+        "end": 39,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "label": "EMBELLISHMENT",
+        "text": "pleated"
+      }
+    ]
+  },
+  {
+    "text": "High Neckline Taffeta gown in Emerald featuring sleeveless and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "NECKLINE",
+        "text": "High Neckline"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "FABRIC",
+        "text": "Taffeta"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Velvet wrap prom gown with lace applique detail in Blush",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Velvet"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 38,
+        "end": 51,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "label": "COLOR",
+        "text": "Blush"
+      }
+    ]
+  },
+  {
+    "text": "Three-Quarter Sleeve Emerald evening gown with sheath silhouette and scalloped hem",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Three-Quarter Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 29,
+        "end": 41,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 69,
+        "end": 82,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Puff Sleeve Champagne party dress with empire silhouette and feather trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Puff Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "COLOR",
+        "text": "Champagne"
+      },
+      {
+        "start": 22,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Ankle Length Georgette prom gown with sequined bodice and halter neckline in Red",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Ankle Length"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "EMBELLISHMENT",
+        "text": "sequined"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "label": "COLOR",
+        "text": "Red"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Satin trumpet formal dress with lace applique detail in Coral",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 25,
+        "end": 37,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 43,
+        "end": 56,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "label": "COLOR",
+        "text": "Coral"
+      }
+    ]
+  },
+  {
+    "text": "High-Low Hem trumpet evening gown in organza with square neckline and bishop sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "High-Low Hem"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      }
+    ]
+  }
+]

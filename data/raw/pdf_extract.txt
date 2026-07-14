@@ -1,0 +1,301 @@
+Product Description Dataset (150 Samples)
+1. Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in navy blue.
+2. Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in sage.
+3. Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in dusty rose.
+4. Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in emerald green.
+5. Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves,
+sequined bodice, available in black.
+6. Maxi crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in ivory.
+7. Floor length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in champagne.
+8. Tea length organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in burgundy.
+9. Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in royal blue.
+10. Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in blush pink.
+11. Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded
+bodice, available in silver.
+12. Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in gold.
+13. Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in red.
+14. Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves,
+ruffle hem, available in lavender.
+15. Knee length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in teal.
+16. Mini crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in navy blue.
+17. Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless,
+side slit, available in sage.
+18. Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in dusty rose.
+19. Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in emerald green.
+20. Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves,
+bow detail, available in black.
+21. Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in ivory.
+22. Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in champagne.
+23. Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves,
+pleated waist, available in burgundy.
+24. Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in royal blue.
+25. Floor length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in blush pink.
+26. Tea length crepe formal gown with column silhouette, illusion neckline, three
+quarter sleeves, corset bodice, available in silver.
+27. Knee length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in gold.
+28. Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in red.
+29. Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather
+trim, available in lavender.
+30. Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in teal.
+31. Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in navy blue.
+32. Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline,
+cap sleeves, floral embroidery, available in sage.
+33. Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in dusty rose.
+34. Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in emerald green.
+35. Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves,
+sequined bodice, available in black.
+36. Maxi crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in ivory.
+37. Floor length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in champagne.
+38. Tea length organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in burgundy.
+39. Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in royal blue.
+40. Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in blush pink.
+41. Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded
+bodice, available in silver.
+42. Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in gold.
+43. Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in red.
+44. Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves,
+ruffle hem, available in lavender.
+45. Knee length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in teal.
+46. Mini crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in navy blue.
+47. Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless,
+side slit, available in sage.
+48. Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in dusty rose.
+49. Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in emerald green.
+50. Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves,
+bow detail, available in black.
+51. Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in ivory.
+52. Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in champagne.
+53. Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves,
+pleated waist, available in burgundy.
+54. Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in royal blue.
+55. Floor length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in blush pink.
+56. Tea length crepe formal gown with column silhouette, illusion neckline, three
+quarter sleeves, corset bodice, available in silver.
+57. Knee length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in gold.
+58. Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in red.
+59. Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather
+trim, available in lavender.
+60. Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in teal.
+61. Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in navy blue.
+62. Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline,
+cap sleeves, floral embroidery, available in sage.
+63. Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in dusty rose.
+64. Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in emerald green.
+65. Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves,
+sequined bodice, available in black.
+66. Maxi crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in ivory.
+67. Floor length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in champagne.
+68. Tea length organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in burgundy.
+69. Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in royal blue.
+70. Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in blush pink.
+71. Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded
+bodice, available in silver.
+72. Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in gold.
+73. Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in red.
+74. Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves,
+ruffle hem, available in lavender.
+75. Knee length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in teal.
+76. Mini crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in navy blue.
+77. Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless,
+side slit, available in sage.
+78. Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in dusty rose.
+79. Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in emerald green.
+80. Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves,
+bow detail, available in black.
+81. Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in ivory.
+82. Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in champagne.
+83. Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves,
+pleated waist, available in burgundy.
+84. Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in royal blue.
+85. Floor length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in blush pink.
+86. Tea length crepe formal gown with column silhouette, illusion neckline, three
+quarter sleeves, corset bodice, available in silver.
+87. Knee length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in gold.
+88. Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in red.
+89. Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather
+trim, available in lavender.
+90. Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in teal.
+91. Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in navy blue.
+92. Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline,
+cap sleeves, floral embroidery, available in sage.
+93. Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in dusty rose.
+94. Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in emerald green.
+95. Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves,
+sequined bodice, available in black.
+96. Maxi crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in ivory.
+97. Floor length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in champagne.
+98. Tea length organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in burgundy.
+99. Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in royal blue.
+100. Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in blush pink.
+101. Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded
+bodice, available in silver.
+102. Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in gold.
+103. Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in red.
+104. Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves,
+ruffle hem, available in lavender.
+105. Knee length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in teal.
+106. Mini crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in navy blue.
+107. Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless,
+side slit, available in sage.
+108. Maxi organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in dusty rose.
+109. Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in emerald green.
+110. Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves,
+bow detail, available in black.
+111. Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in ivory.
+112. Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in champagne.
+113. Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves,
+pleated waist, available in burgundy.
+114. Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in royal blue.
+115. Floor length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in blush pink.
+116. Tea length crepe formal gown with column silhouette, illusion neckline, three
+quarter sleeves, corset bodice, available in silver.
+117. Knee length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in gold.
+118. Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in red.
+119. Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather
+trim, available in lavender.
+120. Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in teal.
+121. Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in navy blue.
+122. Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline,
+cap sleeves, floral embroidery, available in sage.
+123. Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in dusty rose.
+124. Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in emerald green.
+125. Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves,
+sequined bodice, available in black.
+126. Maxi crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in ivory.
+127. Floor length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in champagne.
+128. Tea length organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in burgundy.
+129. Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in royal blue.
+130. Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in blush pink.
+131. Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded
+bodice, available in silver.
+132. Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in gold.
+133. Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter
+sleeves, pleated waist, available in red.
+134. Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves,
+ruffle hem, available in lavender.
+135. Knee length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in teal.
+136. Mini crepe formal gown with column silhouette, illusion neckline, three quarter
+sleeves, corset bodice, available in navy blue.
+137. Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless,
+side slit, available in sage.
+138. Maxi organza maxi dress with bodycon silhouette, one shoulder neckline,
+spaghetti straps, open back, available in dusty rose.
+139. Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves,
+feather trim, available in emerald green.
+140. Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves,
+bow detail, available in black.
+141. Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves,
+beaded bodice, available in ivory.
+142. Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap
+sleeves, floral embroidery, available in champagne.
+143. Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves,
+pleated waist, available in burgundy.
+144. Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle
+hem, available in royal blue.
+145. Floor length velvet prom gown with fit and flare silhouette, square neckline, short
+sleeves, sequined bodice, available in blush pink.
+146. Tea length crepe formal gown with column silhouette, illusion neckline, three
+quarter sleeves, corset bodice, available in silver.
+147. Knee length jersey party dress with empire silhouette, off shoulder neckline,
+sleeveless, side slit, available in gold.
+148. Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti
+straps, open back, available in red.
+149. Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather
+trim, available in lavender.
+150. Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow
+detail, available in teal.

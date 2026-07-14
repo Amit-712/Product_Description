@@ -1,0 +1,826 @@
+[
+  {
+    "text": "Ankle Length wrap bridesmaid dress in velvet with strapless neckline and short sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Ankle Length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 18,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 50,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "strapless neckline"
+      },
+      {
+        "start": 73,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Knee Length Crepe maxi dress with floral embroidery bodice and one shoulder in Emerald",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee Length"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "one shoulder"
+      },
+      {
+        "start": 79,
+        "end": 86,
+        "label": "COLOR",
+        "text": "Emerald"
+      }
+    ]
+  },
+  {
+    "text": "Three-Quarter Sleeve Satin fit and flare evening gown with sequined detail in Burgundy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Three-Quarter Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 27,
+        "end": 40,
+        "label": "SILHOUETTE",
+        "text": "fit and flare"
+      },
+      {
+        "start": 41,
+        "end": 53,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "label": "EMBELLISHMENT",
+        "text": "sequined"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "label": "COLOR",
+        "text": "Burgundy"
+      }
+    ]
+  },
+  {
+    "text": "High-Low Hem Organza maxi dress with floral embroidery bodice and high neckline in Plum",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "High-Low Hem"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "Organza"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 66,
+        "end": 79,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "label": "COLOR",
+        "text": "Plum"
+      }
+    ]
+  },
+  {
+    "text": "A-line evening gown crafted from taffeta with sweep train and lace applique accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "A-line"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "taffeta"
+      },
+      {
+        "start": 46,
+        "end": 57,
+        "label": "LENGTH",
+        "text": "sweep train"
+      },
+      {
+        "start": 62,
+        "end": 75,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Burgundy party dress with wrap silhouette and no embellishment",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "label": "COLOR",
+        "text": "Burgundy"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      }
+    ]
+  },
+  {
+    "text": "Cold Shoulder Sleeve Jersey wrap evening gown with beaded detail in Blush",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Cold Shoulder Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 28,
+        "end": 32,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "label": "COLOR",
+        "text": "Blush"
+      }
+    ]
+  },
+  {
+    "text": "Strapless Neckline Lace gown in Royal Navy featuring long sleeve and chapel train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 18,
+        "label": "NECKLINE",
+        "text": "Strapless Neckline"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "label": "COLOR",
+        "text": "Royal Navy"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 69,
+        "end": 81,
+        "label": "LENGTH",
+        "text": "chapel train"
+      }
+    ]
+  },
+  {
+    "text": "Blush Jersey evening gown with sweetheart neckline, short sleeve, and floral embroidery trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "COLOR",
+        "text": "Blush"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 13,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 52,
+        "end": 64,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 70,
+        "end": 87,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      }
+    ]
+  },
+  {
+    "text": "Tea Length Jersey prom gown with crystal embellishment bodice and illusion neckline in Plum",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea Length"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 33,
+        "end": 54,
+        "label": "EMBELLISHMENT",
+        "text": "crystal embellishment"
+      },
+      {
+        "start": 66,
+        "end": 83,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "label": "COLOR",
+        "text": "Plum"
+      }
+    ]
+  },
+  {
+    "text": "Column evening gown crafted from organza with floor length and floral embroidery accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Column"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "LENGTH",
+        "text": "floor length"
+      },
+      {
+        "start": 63,
+        "end": 80,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Crepe a-line party dress with lace applique detail in Lavender",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "label": "COLOR",
+        "text": "Lavender"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Silk gown in Coral featuring puff sleeve and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "label": "COLOR",
+        "text": "Coral"
+      },
+      {
+        "start": 47,
+        "end": 58,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Halter Neckline Organza gown in Silver featuring bishop sleeve and floor length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "NECKLINE",
+        "text": "Halter Neckline"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Organza"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "label": "COLOR",
+        "text": "Silver"
+      },
+      {
+        "start": 49,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "label": "LENGTH",
+        "text": "floor length"
+      }
+    ]
+  },
+  {
+    "text": "Ankle Length Silk formal dress with feather trim bodice and boat neckline in Royal Navy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Ankle Length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 18,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "label": "COLOR",
+        "text": "Royal Navy"
+      }
+    ]
+  },
+  {
+    "text": "Lace Applique ball gown formal dress featuring a illusion neckline and bishop sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "EMBELLISHMENT",
+        "text": "Lace Applique"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 49,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      }
+    ]
+  },
+  {
+    "text": "High-Low Hem a-line cocktail dress in organza with halter neckline and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "High-Low Hem"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Feather Trim column bridesmaid dress featuring a one shoulder and three-quarter sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "EMBELLISHMENT",
+        "text": "Feather Trim"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 20,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "one shoulder"
+      },
+      {
+        "start": 66,
+        "end": 86,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Lace Applique column maxi dress featuring a square neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "EMBELLISHMENT",
+        "text": "Lace Applique"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 44,
+        "end": 59,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Sequined column cocktail dress featuring a halter neckline and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "EMBELLISHMENT",
+        "text": "Sequined"
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 16,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 43,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Corset Bodice shift wedding dress featuring a off shoulder and bishop sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "EMBELLISHMENT",
+        "text": "Corset Bodice"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Boat Neckline Chiffon gown in Lavender featuring cap sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "NECKLINE",
+        "text": "Boat Neckline"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "label": "COLOR",
+        "text": "Lavender"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      },
+      {
+        "start": 64,
+        "end": 75,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  }
+]

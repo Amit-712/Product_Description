@@ -1,0 +1,3875 @@
+[
+  {
+    "text": "Tea Length Jersey wedding dress with no embellishment bodice and illusion neckline in Coral",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea Length"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 65,
+        "end": 82,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "label": "COLOR",
+        "text": "Coral"
+      }
+    ]
+  },
+  {
+    "text": "Ivory Lace wedding dress with scoop neckline, sleeveless, and no embellishment trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 11,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 30,
+        "end": 44,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Ivory prom gown with wrap silhouette and no embellishment",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      }
+    ]
+  },
+  {
+    "text": "Sheath cocktail dress crafted from satin with tea length and beaded accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Sheath"
+      },
+      {
+        "start": 7,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "label": "LENGTH",
+        "text": "tea length"
+      },
+      {
+        "start": 61,
+        "end": 67,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      }
+    ]
+  },
+  {
+    "text": "A-line evening gown crafted from organza with high-low hem and feather trim accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "A-line"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "V Neckline Crepe gown in Gold featuring bishop sleeve and high-low hem",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "NECKLINE",
+        "text": "V Neckline"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "label": "COLOR",
+        "text": "Gold"
+      },
+      {
+        "start": 40,
+        "end": 53,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Tulle gown in Gold featuring cap sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Tulle"
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "label": "COLOR",
+        "text": "Gold"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      },
+      {
+        "start": 62,
+        "end": 73,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Ivory Silk bridesmaid dress with v neckline, short sleeve, and pleated trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "pleated"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Chiffon gown in Blush featuring puff sleeve and ankle length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "label": "COLOR",
+        "text": "Blush"
+      },
+      {
+        "start": 50,
+        "end": 61,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 66,
+        "end": 78,
+        "label": "LENGTH",
+        "text": "ankle length"
+      }
+    ]
+  },
+  {
+    "text": "Crystal Embellishment trumpet prom gown featuring a boat neckline and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 21,
+        "label": "EMBELLISHMENT",
+        "text": "Crystal Embellishment"
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 52,
+        "end": 65,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 70,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Sheath formal dress crafted from chiffon with sweep train and feather trim accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Sheath"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 46,
+        "end": 57,
+        "label": "LENGTH",
+        "text": "sweep train"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Tea Length empire prom gown in organza with sweetheart neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea Length"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 44,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Square Neckline Chiffon gown in Blush featuring puff sleeve and ankle length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "NECKLINE",
+        "text": "Square Neckline"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "label": "COLOR",
+        "text": "Blush"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 64,
+        "end": 76,
+        "label": "LENGTH",
+        "text": "ankle length"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Jersey gown in Blush featuring three-quarter sleeve and chapel train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 33,
+        "end": 38,
+        "label": "COLOR",
+        "text": "Blush"
+      },
+      {
+        "start": 49,
+        "end": 69,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      },
+      {
+        "start": 74,
+        "end": 86,
+        "label": "LENGTH",
+        "text": "chapel train"
+      }
+    ]
+  },
+  {
+    "text": "Column party dress crafted from jersey with knee length and glitter accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Column"
+      },
+      {
+        "start": 7,
+        "end": 18,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 44,
+        "end": 55,
+        "label": "LENGTH",
+        "text": "knee length"
+      },
+      {
+        "start": 60,
+        "end": 67,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Puff Sleeve Ivory evening gown with mermaid silhouette and pleated",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Puff Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 18,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "label": "EMBELLISHMENT",
+        "text": "pleated"
+      }
+    ]
+  },
+  {
+    "text": "Knee Length Tulle bridesmaid dress with floral embroidery bodice and sweetheart neckline in Burgundy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee Length"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Tulle"
+      },
+      {
+        "start": 18,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 69,
+        "end": 88,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "label": "COLOR",
+        "text": "Burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Wrap party dress crafted from crepe with ankle length and beaded waist accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "SILHOUETTE",
+        "text": "Wrap"
+      },
+      {
+        "start": 5,
+        "end": 16,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 41,
+        "end": 53,
+        "label": "LENGTH",
+        "text": "ankle length"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "beaded waist"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Red maxi dress with sheath silhouette and corset bodice",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "label": "COLOR",
+        "text": "Red"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      }
+    ]
+  },
+  {
+    "text": "Sweetheart Neckline Silk gown in Royal Navy featuring long sleeve and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 19,
+        "label": "NECKLINE",
+        "text": "Sweetheart Neckline"
+      },
+      {
+        "start": 20,
+        "end": 24,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "label": "COLOR",
+        "text": "Royal Navy"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Mini column formal dress in taffeta with v neckline and three-quarter sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 12,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "label": "FABRIC",
+        "text": "taffeta"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 56,
+        "end": 76,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Knee Length fit and flare cocktail dress in tulle with off shoulder and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee Length"
+      },
+      {
+        "start": 12,
+        "end": 25,
+        "label": "SILHOUETTE",
+        "text": "fit and flare"
+      },
+      {
+        "start": 26,
+        "end": 40,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Short Sleeve Satin shift party dress with beaded waist detail in Ivory",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "SLEEVE",
+        "text": "Short Sleeve"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "label": "EMBELLISHMENT",
+        "text": "beaded waist"
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "label": "COLOR",
+        "text": "Ivory"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Georgette gown in Ivory featuring cap sleeve and high-low hem",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      }
+    ]
+  },
+  {
+    "text": "One Shoulder Lace gown in Charcoal featuring three-quarter sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "NECKLINE",
+        "text": "One Shoulder"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "label": "COLOR",
+        "text": "Charcoal"
+      },
+      {
+        "start": 45,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Knee Length Organza cocktail dress with glitter bodice and illusion neckline in Mauve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee Length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "Organza"
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      },
+      {
+        "start": 59,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "label": "COLOR",
+        "text": "Mauve"
+      }
+    ]
+  },
+  {
+    "text": "Trumpet prom gown crafted from lace with knee length and sequined accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Trumpet"
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "label": "LENGTH",
+        "text": "knee length"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "label": "EMBELLISHMENT",
+        "text": "sequined"
+      }
+    ]
+  },
+  {
+    "text": "V Neckline Lace gown in Royal Navy featuring sleeveless and ankle length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "NECKLINE",
+        "text": "V Neckline"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "label": "COLOR",
+        "text": "Royal Navy"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 60,
+        "end": 72,
+        "label": "LENGTH",
+        "text": "ankle length"
+      }
+    ]
+  },
+  {
+    "text": "Mini ball gown prom gown in lace with v neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 28,
+        "end": 32,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Crystal Embellishment shift maxi dress featuring a square neckline and bishop sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 21,
+        "label": "EMBELLISHMENT",
+        "text": "Crystal Embellishment"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Jersey gown in Dusty Blue featuring cold shoulder sleeve and high-low hem",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "label": "COLOR",
+        "text": "Dusty Blue"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      },
+      {
+        "start": 79,
+        "end": 91,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      }
+    ]
+  },
+  {
+    "text": "Sleeveless Taffeta mermaid bridesmaid dress with feather trim detail in Burgundy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Sleeveless"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "Taffeta"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      },
+      {
+        "start": 27,
+        "end": 43,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "label": "COLOR",
+        "text": "Burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Illusion Neckline Georgette gown in Black featuring bishop sleeve and ankle length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "NECKLINE",
+        "text": "Illusion Neckline"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "COLOR",
+        "text": "Black"
+      },
+      {
+        "start": 52,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "LENGTH",
+        "text": "ankle length"
+      }
+    ]
+  },
+  {
+    "text": "Chapel Train Velvet evening gown with no embellishment bodice and scoop neckline in Sage",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Chapel Train"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "Velvet"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "label": "COLOR",
+        "text": "Sage"
+      }
+    ]
+  },
+  {
+    "text": "Glitter wrap party dress featuring a boat neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "EMBELLISHMENT",
+        "text": "Glitter"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Trumpet party dress crafted from sequin with knee length and no embellishment accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Trumpet"
+      },
+      {
+        "start": 8,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "label": "FABRIC",
+        "text": "sequin"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Mini Crepe evening gown with beaded bodice and illusion neckline in Silver",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 11,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "label": "COLOR",
+        "text": "Silver"
+      }
+    ]
+  },
+  {
+    "text": "One Shoulder Silk gown in Coral featuring puff sleeve and chapel train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "NECKLINE",
+        "text": "One Shoulder"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "COLOR",
+        "text": "Coral"
+      },
+      {
+        "start": 42,
+        "end": 53,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "label": "LENGTH",
+        "text": "chapel train"
+      }
+    ]
+  },
+  {
+    "text": "High Neckline Taffeta gown in Gold featuring long sleeve and knee length",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "NECKLINE",
+        "text": "High Neckline"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "FABRIC",
+        "text": "Taffeta"
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "label": "COLOR",
+        "text": "Gold"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 61,
+        "end": 72,
+        "label": "LENGTH",
+        "text": "knee length"
+      }
+    ]
+  },
+  {
+    "text": "Empire bridesmaid dress crafted from velvet with knee length and glitter accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Empire"
+      },
+      {
+        "start": 7,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "label": "LENGTH",
+        "text": "knee length"
+      },
+      {
+        "start": 65,
+        "end": 72,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Mini shift evening gown in velvet with scoop neckline and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 11,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 58,
+        "end": 78,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Feather Trim wrap maxi dress featuring a high neckline and bishop sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "EMBELLISHMENT",
+        "text": "Feather Trim"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "SILHOUETTE",
+        "text": "wrap"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 41,
+        "end": 54,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 59,
+        "end": 72,
+        "label": "SLEEVE",
+        "text": "bishop sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Corset Bodice sheath maxi dress featuring a v neckline and long sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "EMBELLISHMENT",
+        "text": "Corset Bodice"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 59,
+        "end": 70,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Feather Trim shift cocktail dress featuring a sweetheart neckline and short sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "EMBELLISHMENT",
+        "text": "Feather Trim"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 19,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 46,
+        "end": 65,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Sage Jersey evening gown with illusion neckline, cold shoulder sleeve, and no embellishment trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "COLOR",
+        "text": "Sage"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 12,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 30,
+        "end": 47,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 49,
+        "end": 69,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Sage party dress with ball gown silhouette and embroidered",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "COLOR",
+        "text": "Sage"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 34,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 59,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "embroidered"
+      }
+    ]
+  },
+  {
+    "text": "Bell Sleeve Sequin empire party dress with feather trim detail in Charcoal",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Bell Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "Sequin"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 26,
+        "end": 37,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 43,
+        "end": 55,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "label": "COLOR",
+        "text": "Charcoal"
+      }
+    ]
+  },
+  {
+    "text": "Column formal dress crafted from silk with high-low hem and feather trim accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Column"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 43,
+        "end": 55,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      },
+      {
+        "start": 60,
+        "end": 72,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Wrap cocktail dress crafted from chiffon with high-low hem and pleated accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "SILHOUETTE",
+        "text": "Wrap"
+      },
+      {
+        "start": 5,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "pleated"
+      }
+    ]
+  },
+  {
+    "text": "Sleeveless Charcoal wedding dress with empire silhouette and floral embroidery",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Sleeveless"
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "label": "COLOR",
+        "text": "Charcoal"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 61,
+        "end": 78,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      }
+    ]
+  },
+  {
+    "text": "Short Sleeve Black evening gown with mermaid silhouette and no embellishment",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "SLEEVE",
+        "text": "Short Sleeve"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "COLOR",
+        "text": "Black"
+      },
+      {
+        "start": 19,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      }
+    ]
+  },
+  {
+    "text": "Sweetheart Neckline Taffeta gown in Plum featuring long sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 19,
+        "label": "NECKLINE",
+        "text": "Sweetheart Neckline"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Taffeta"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "label": "COLOR",
+        "text": "Plum"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 67,
+        "end": 78,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Floor Length trumpet prom gown in crepe with square neckline and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor Length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 45,
+        "end": 60,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 65,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Champagne Velvet maxi dress with scoop neckline, puff sleeve, and feather trim trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "COLOR",
+        "text": "Champagne"
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "Velvet"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 33,
+        "end": 47,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 66,
+        "end": 78,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Three-Quarter Sleeve Champagne bridesmaid dress with column silhouette and glitter",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Three-Quarter Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "label": "COLOR",
+        "text": "Champagne"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Crystal Embellishment fit and flare party dress featuring a square neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 21,
+        "label": "EMBELLISHMENT",
+        "text": "Crystal Embellishment"
+      },
+      {
+        "start": 22,
+        "end": 35,
+        "label": "SILHOUETTE",
+        "text": "fit and flare"
+      },
+      {
+        "start": 36,
+        "end": 47,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Plum Georgette wedding dress with boat neckline, cap sleeve, and embroidered trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "COLOR",
+        "text": "Plum"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "label": "EMBELLISHMENT",
+        "text": "embroidered"
+      }
+    ]
+  },
+  {
+    "text": "Simple empire maxi dress featuring a square neckline and three-quarter sleeve",
+    "entities": [
+      {
+        "start": 7,
+        "end": 13,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 37,
+        "end": 52,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 57,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Sweetheart Neckline Crepe gown in Sage featuring long sleeve and mini",
+    "entities": [
+      {
+        "start": 0,
+        "end": 19,
+        "label": "NECKLINE",
+        "text": "Sweetheart Neckline"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "label": "COLOR",
+        "text": "Sage"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "label": "LENGTH",
+        "text": "mini"
+      }
+    ]
+  },
+  {
+    "text": "Short Sleeve Coral cocktail dress with column silhouette and glitter",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "SLEEVE",
+        "text": "Short Sleeve"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "COLOR",
+        "text": "Coral"
+      },
+      {
+        "start": 19,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Mermaid party dress crafted from organza with floor length and scalloped hem accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Mermaid"
+      },
+      {
+        "start": 8,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "LENGTH",
+        "text": "floor length"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Sweep Train sheath evening gown in taffeta with sweetheart neckline and bell sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Sweep Train"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 19,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "label": "FABRIC",
+        "text": "taffeta"
+      },
+      {
+        "start": 48,
+        "end": 67,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Beaded ball gown wedding dress featuring a one shoulder and long sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "EMBELLISHMENT",
+        "text": "Beaded"
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "label": "SILHOUETTE",
+        "text": "ball gown"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 43,
+        "end": 55,
+        "label": "NECKLINE",
+        "text": "one shoulder"
+      },
+      {
+        "start": 60,
+        "end": 71,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Georgette shift prom gown with ruched detail in Ivory",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "label": "EMBELLISHMENT",
+        "text": "ruched"
+      },
+      {
+        "start": 59,
+        "end": 64,
+        "label": "COLOR",
+        "text": "Ivory"
+      }
+    ]
+  },
+  {
+    "text": "Tea Length Georgette party dress with scalloped hem bodice and off shoulder in Black",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea Length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 38,
+        "end": 51,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 79,
+        "end": 84,
+        "label": "COLOR",
+        "text": "Black"
+      }
+    ]
+  },
+  {
+    "text": "Sweep Train Organza prom gown with lace applique bodice and illusion neckline in Lavender",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Sweep Train"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "Organza"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 48,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      },
+      {
+        "start": 60,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "label": "COLOR",
+        "text": "Lavender"
+      }
+    ]
+  },
+  {
+    "text": "Mermaid party dress crafted from satin with ankle length and scalloped hem accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Mermaid"
+      },
+      {
+        "start": 8,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 33,
+        "end": 38,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 44,
+        "end": 56,
+        "label": "LENGTH",
+        "text": "ankle length"
+      },
+      {
+        "start": 61,
+        "end": 74,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Dusty Blue Lace bridesmaid dress with square neckline, sleeveless, and lace applique trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "COLOR",
+        "text": "Dusty Blue"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 38,
+        "end": 53,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      }
+    ]
+  },
+  {
+    "text": "Beaded Waist a-line prom gown featuring a square neckline and sleeveless",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "EMBELLISHMENT",
+        "text": "Beaded Waist"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 42,
+        "end": 57,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Ball Gown maxi dress crafted from velvet with ankle length and lace applique accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "SILHOUETTE",
+        "text": "Ball Gown"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "label": "LENGTH",
+        "text": "ankle length"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      }
+    ]
+  },
+  {
+    "text": "Mauve Crepe formal dress with halter neckline, sleeveless, and pleated trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "COLOR",
+        "text": "Mauve"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 12,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 30,
+        "end": 45,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "label": "EMBELLISHMENT",
+        "text": "pleated"
+      }
+    ]
+  },
+  {
+    "text": "Mini sheath maxi dress in organza with square neckline and cold shoulder sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "SILHOUETTE",
+        "text": "sheath"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 39,
+        "end": 54,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 59,
+        "end": 79,
+        "label": "SLEEVE",
+        "text": "cold shoulder sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Cold Shoulder Sleeve Sequin a-line cocktail dress with lace applique detail in Plum",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "label": "SLEEVE",
+        "text": "Cold Shoulder Sleeve"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "label": "FABRIC",
+        "text": "Sequin"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 35,
+        "end": 49,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 55,
+        "end": 68,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      },
+      {
+        "start": 79,
+        "end": 83,
+        "label": "COLOR",
+        "text": "Plum"
+      }
+    ]
+  },
+  {
+    "text": "Bell Sleeve Lavender cocktail dress with a-line silhouette and feather trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Bell Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 20,
+        "label": "COLOR",
+        "text": "Lavender"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Mini Satin evening gown with embroidered bodice and halter neckline in Coral",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 11,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "label": "EMBELLISHMENT",
+        "text": "embroidered"
+      },
+      {
+        "start": 52,
+        "end": 67,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 71,
+        "end": 76,
+        "label": "COLOR",
+        "text": "Coral"
+      }
+    ]
+  },
+  {
+    "text": "Ball Gown bridesmaid dress crafted from satin with sweep train and scalloped hem accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "SILHOUETTE",
+        "text": "Ball Gown"
+      },
+      {
+        "start": 10,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "label": "LENGTH",
+        "text": "sweep train"
+      },
+      {
+        "start": 67,
+        "end": 80,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Floral Embroidery shift cocktail dress featuring a v neckline and cap sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "EMBELLISHMENT",
+        "text": "Floral Embroidery"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Floor Length empire bridesmaid dress in crepe with halter neckline and bell sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor Length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "empire"
+      },
+      {
+        "start": 20,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Wrap maxi dress crafted from sequin with floor length and lace applique accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "SILHOUETTE",
+        "text": "Wrap"
+      },
+      {
+        "start": 5,
+        "end": 15,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "label": "FABRIC",
+        "text": "sequin"
+      },
+      {
+        "start": 41,
+        "end": 53,
+        "label": "LENGTH",
+        "text": "floor length"
+      },
+      {
+        "start": 58,
+        "end": 71,
+        "label": "EMBELLISHMENT",
+        "text": "lace applique"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Crepe trumpet evening gown with crystal embellishment detail in Coral",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 26,
+        "end": 38,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 44,
+        "end": 65,
+        "label": "EMBELLISHMENT",
+        "text": "crystal embellishment"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "label": "COLOR",
+        "text": "Coral"
+      }
+    ]
+  },
+  {
+    "text": "One Shoulder Silk gown in Burgundy featuring three-quarter sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "NECKLINE",
+        "text": "One Shoulder"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Silk"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "label": "COLOR",
+        "text": "Burgundy"
+      },
+      {
+        "start": 45,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Long Sleeve Dusty Blue evening gown with mermaid silhouette and floral embroidery",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "SLEEVE",
+        "text": "Long Sleeve"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "label": "COLOR",
+        "text": "Dusty Blue"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      },
+      {
+        "start": 64,
+        "end": 81,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      }
+    ]
+  },
+  {
+    "text": "Emerald Georgette wedding dress with boat neckline, cap sleeve, and floral embroidery trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      },
+      {
+        "start": 68,
+        "end": 85,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      }
+    ]
+  },
+  {
+    "text": "High-Low Hem Satin bridesmaid dress with embroidered bodice and strapless neckline in Red",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "High-Low Hem"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 19,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "label": "EMBELLISHMENT",
+        "text": "embroidered"
+      },
+      {
+        "start": 64,
+        "end": 82,
+        "label": "NECKLINE",
+        "text": "strapless neckline"
+      }
+    ]
+  },
+  {
+    "text": "Burgundy Crepe cocktail dress with scoop neckline, sleeveless, and scalloped hem trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "COLOR",
+        "text": "Burgundy"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 15,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 35,
+        "end": 49,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 67,
+        "end": 80,
+        "label": "EMBELLISHMENT",
+        "text": "scalloped hem"
+      }
+    ]
+  },
+  {
+    "text": "Champagne Organza wedding dress with strapless neckline, three-quarter sleeve, and feather trim trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "COLOR",
+        "text": "Champagne"
+      },
+      {
+        "start": 10,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Organza"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 55,
+        "label": "NECKLINE",
+        "text": "strapless neckline"
+      },
+      {
+        "start": 57,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "three-quarter sleeve"
+      },
+      {
+        "start": 83,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Chapel Train trumpet prom gown in organza with square neckline and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Chapel Train"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 47,
+        "end": 62,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 67,
+        "end": 78,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Sleeveless Crepe a-line maxi dress with beaded detail in Dusty Blue",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Sleeveless"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "Crepe"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "label": "COLOR",
+        "text": "Dusty Blue"
+      }
+    ]
+  },
+  {
+    "text": "Simple shift prom gown featuring a off shoulder and sleeveless",
+    "entities": [
+      {
+        "start": 7,
+        "end": 12,
+        "label": "SILHOUETTE",
+        "text": "shift"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 47,
+        "label": "NECKLINE",
+        "text": "off shoulder"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      }
+    ]
+  },
+  {
+    "text": "Column formal dress crafted from crepe with tea length and glitter accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SILHOUETTE",
+        "text": "Column"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 33,
+        "end": 38,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "label": "LENGTH",
+        "text": "tea length"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Floral Embroidery fit and flare prom gown featuring a square neckline and short sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "EMBELLISHMENT",
+        "text": "Floral Embroidery"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "SILHOUETTE",
+        "text": "fit and flare"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 54,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 74,
+        "end": 86,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Emerald Velvet wedding dress with strapless neckline, puff sleeve, and sequined trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 8,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "Velvet"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "label": "NECKLINE",
+        "text": "strapless neckline"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "label": "EMBELLISHMENT",
+        "text": "sequined"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Jersey a-line maxi dress with feather trim detail in Burgundy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "Jersey"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 41,
+        "end": 53,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "label": "COLOR",
+        "text": "Burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Wrap evening gown crafted from taffeta with high-low hem and glitter accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "SILHOUETTE",
+        "text": "Wrap"
+      },
+      {
+        "start": 5,
+        "end": 17,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "label": "FABRIC",
+        "text": "taffeta"
+      },
+      {
+        "start": 44,
+        "end": 56,
+        "label": "LENGTH",
+        "text": "high-low hem"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      }
+    ]
+  },
+  {
+    "text": "Ruched column party dress featuring a v neckline and cap sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "EMBELLISHMENT",
+        "text": "Ruched"
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "label": "SILHOUETTE",
+        "text": "column"
+      },
+      {
+        "start": 14,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "NECKLINE",
+        "text": "v neckline"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "label": "SLEEVE",
+        "text": "cap sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Coral Georgette evening gown with high neckline, short sleeve, and beaded waist trim",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "COLOR",
+        "text": "Coral"
+      },
+      {
+        "start": 6,
+        "end": 15,
+        "label": "FABRIC",
+        "text": "Georgette"
+      },
+      {
+        "start": 16,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "evening gown"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "label": "EMBELLISHMENT",
+        "text": "beaded waist"
+      }
+    ]
+  },
+  {
+    "text": "Sweep Train trumpet cocktail dress in tulle with sweetheart neckline and puff sleeve",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Sweep Train"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "SILHOUETTE",
+        "text": "trumpet"
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 49,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 73,
+        "end": 84,
+        "label": "SLEEVE",
+        "text": "puff sleeve"
+      }
+    ]
+  },
+  {
+    "text": "Bishop Sleeve Satin a-line formal dress with beaded detail in Sage",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "SLEEVE",
+        "text": "Bishop Sleeve"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "Satin"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "label": "SILHOUETTE",
+        "text": "a-line"
+      },
+      {
+        "start": 27,
+        "end": 39,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 45,
+        "end": 51,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "label": "COLOR",
+        "text": "Sage"
+      }
+    ]
+  },
+  {
+    "text": "Square Neckline Velvet gown in Black featuring short sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "NECKLINE",
+        "text": "Square Neckline"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "label": "FABRIC",
+        "text": "Velvet"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "label": "COLOR",
+        "text": "Black"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 64,
+        "end": 75,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Boat Neckline Taffeta gown in Emerald featuring long sleeve and mini",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "NECKLINE",
+        "text": "Boat Neckline"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "FABRIC",
+        "text": "Taffeta"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "label": "COLOR",
+        "text": "Emerald"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "label": "SLEEVE",
+        "text": "long sleeve"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "label": "LENGTH",
+        "text": "mini"
+      }
+    ]
+  },
+  {
+    "text": "Square Neckline Chiffon gown in Ivory featuring short sleeve and sweep train",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "NECKLINE",
+        "text": "Square Neckline"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "label": "COLOR",
+        "text": "Ivory"
+      },
+      {
+        "start": 48,
+        "end": 60,
+        "label": "SLEEVE",
+        "text": "short sleeve"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "label": "LENGTH",
+        "text": "sweep train"
+      }
+    ]
+  },
+  {
+    "text": "Trumpet bridesmaid dress crafted from taffeta with tea length and ruched accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Trumpet"
+      },
+      {
+        "start": 8,
+        "end": 24,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "label": "FABRIC",
+        "text": "taffeta"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "LENGTH",
+        "text": "tea length"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "label": "EMBELLISHMENT",
+        "text": "ruched"
+      }
+    ]
+  },
+  {
+    "text": "Cap Sleeve Lace mermaid formal dress with glitter detail in Champagne",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SLEEVE",
+        "text": "Cap Sleeve"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "FABRIC",
+        "text": "Lace"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "label": "SILHOUETTE",
+        "text": "mermaid"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 42,
+        "end": 49,
+        "label": "EMBELLISHMENT",
+        "text": "glitter"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "label": "COLOR",
+        "text": "Champagne"
+      }
+    ]
+  },
+  {
+    "text": "Mermaid formal dress crafted from velvet with mini and feather trim accents",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SILHOUETTE",
+        "text": "Mermaid"
+      },
+      {
+        "start": 8,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "formal dress"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "label": "LENGTH",
+        "text": "mini"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      }
+    ]
+  },
+  {
+    "text": "Mini Chiffon cocktail dress with beaded bodice and one shoulder in Royal Navy",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "Chiffon"
+      },
+      {
+        "start": 13,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "label": "EMBELLISHMENT",
+        "text": "beaded"
+      },
+      {
+        "start": 51,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "one shoulder"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "label": "COLOR",
+        "text": "Royal Navy"
+      }
+    ]
+  }
+]

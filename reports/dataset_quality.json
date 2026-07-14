@@ -1,0 +1,38 @@
+{
+  "total": 150,
+  "unique_exact": 30,
+  "exact_duplicate_groups": 30,
+  "exact_duplicate_rows": 120,
+  "unique_templates": 30,
+  "template_duplicate_rows": 120,
+  "unparsed_sentences": 0,
+  "top_exact_duplicates": [
+    {
+      "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long slee...",
+      "count": 5
+    },
+    {
+      "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, ...",
+      "count": 5
+    },
+    {
+      "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutt...",
+      "count": 5
+    },
+    {
+      "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, r...",
+      "count": 5
+    },
+    {
+      "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short slee...",
+      "count": 5
+    }
+  ],
+  "template_repetition": {
+    "Floor length|chiffon|evening dress|A line silhouette|V neckline|long sleeves|beaded bodice": 5,
+    "Tea length|satin|bridesmaid dress|mermaid silhouette|sweetheart neckline|cap sleeves|floral embroidery": 5,
+    "Knee length|lace|wedding dress|ball gown silhouette|halter neckline|flutter sleeves|pleated waist": 5,
+    "Mini|tulle|cocktail dress|sheath silhouette|boat neckline|puff sleeves|ruffle hem": 5,
+    "Midi|velvet|prom gown|fit and flare silhouette|square neckline|short sleeves|sequined bodice": 5
+  }
+}

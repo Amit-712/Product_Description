@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.eg
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts
+model/best_model/checkpoints/
+model/best_model/model.safetensors
+# model/best_model/checkpoint-*/
+model/best_model/logs/
+*.pt
+*.bin
+training_args.bin
+# Keep trained model weights for deployment
+!model/best_model/model.safetensors
+
+# Reports generated at runtime (optional - keep metrics in repo after eval)
+# reports/metrics.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.local
+
+# Response files
+response_*.json
+test_unlabeled.pdf
+
+
+model/best_model/model.safetensors

@@ -1,0 +1,48 @@
+{
+  "total_rows": 150,
+  "unique_descriptions": 150,
+  "label_found_counts": {
+    "CATEGORY": 122,
+    "SILHOUETTE": 94,
+    "FABRIC": 109,
+    "NECKLINE": 94,
+    "SLEEVE": 114,
+    "LENGTH": 79,
+    "EMBELLISHMENT": 96,
+    "COLOR": 90
+  },
+  "label_missing_counts": {
+    "CATEGORY": 28,
+    "SILHOUETTE": 56,
+    "FABRIC": 41,
+    "NECKLINE": 56,
+    "SLEEVE": 36,
+    "LENGTH": 71,
+    "EMBELLISHMENT": 40,
+    "COLOR": 60
+  },
+  "total_warnings": 388,
+  "sample_warnings": [
+    "CATEGORY value 'Prom Gown' not found in text",
+    "SILHOUETTE value 'Ball Gown' not found in text",
+    "EMBELLISHMENT value 'Embroidered' not found in text",
+    "CATEGORY value 'Cocktail Dress' not found in text",
+    "SILHOUETTE value 'A-line' not found in text",
+    "EMBELLISHMENT value 'Crystal Embellishment' not found in text",
+    "NECKLINE value 'Scoop Neckline' not found in text",
+    "SLEEVE value 'Bell Sleeve' not found in text",
+    "COLOR value 'Black' not found in text",
+    "NECKLINE value 'Halter Neckline' not found in text",
+    "SLEEVE value 'Short Sleeve' not found in text",
+    "COLOR value 'Silver' not found in text",
+    "FABRIC value 'Crepe' not found in text",
+    "LENGTH value 'High-Low Hem' not found in text",
+    "COLOR value 'Blush' not found in text",
+    "EMBELLISHMENT value 'Beaded Waist' not found in text",
+    "COLOR value 'Royal Navy' not found in text",
+    "NECKLINE value 'Halter Neckline' not found in text",
+    "LENGTH value 'Chapel Train' not found in text",
+    "NECKLINE value 'Halter Neckline' not found in text"
+  ],
+  "avg_entities_per_row": 5.32
+}

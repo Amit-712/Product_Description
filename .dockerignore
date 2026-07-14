@@ -1,0 +1,15 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+*.pyc
+model/best_model/checkpoints
+model/best_model/logs
+reports
+notebooks/.ipynb_checkpoints
+data/raw/pdf_extract.txt
+Product_Description_Dataset_150_Samples.pdf
+*.pt
+*.bin
+training_args.bin

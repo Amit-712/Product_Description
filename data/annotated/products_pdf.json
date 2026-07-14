@@ -1,0 +1,7952 @@
+[
+  {
+    "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 93,
+        "end": 110,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Maxi crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Floor length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Tea length organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 94,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 96,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 121,
+        "end": 124,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 17,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Knee length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Mini crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 85,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Floor length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Tea length crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Knee length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 93,
+        "end": 110,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Maxi crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Floor length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Tea length organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 94,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 96,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 121,
+        "end": 124,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 17,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Knee length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Mini crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 85,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Floor length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Tea length crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Knee length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 93,
+        "end": 110,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Maxi crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Floor length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Tea length organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 94,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 96,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 121,
+        "end": 124,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 17,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Knee length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Mini crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 85,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Floor length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Tea length crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Knee length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 93,
+        "end": 110,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Maxi crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Floor length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Tea length organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 94,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 96,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 121,
+        "end": 124,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 17,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Knee length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Mini crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 85,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Floor length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Tea length crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Knee length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Floor length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 40,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Tea length satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 93,
+        "end": 110,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Knee length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Mini tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Midi velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Maxi crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Floor length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Tea length organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 94,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 96,
+        "end": 105,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Knee length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Mini georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Midi chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Maxi satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Floor length lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 121,
+        "end": 124,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Tea length tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 17,
+        "end": 31,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Knee length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  },
+  {
+    "text": "Mini crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in navy blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 11,
+        "end": 22,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "label": "COLOR",
+        "text": "navy blue"
+      }
+    ]
+  },
+  {
+    "text": "Midi jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in sage.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "label": "COLOR",
+        "text": "sage"
+      }
+    ]
+  },
+  {
+    "text": "Maxi organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in dusty rose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "label": "COLOR",
+        "text": "dusty rose"
+      }
+    ]
+  },
+  {
+    "text": "Floor length silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in emerald green.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 85,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "label": "COLOR",
+        "text": "emerald green"
+      }
+    ]
+  },
+  {
+    "text": "Tea length georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in black.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "COLOR",
+        "text": "black"
+      }
+    ]
+  },
+  {
+    "text": "Knee length chiffon evening dress with A line silhouette, V neckline, long sleeves, beaded bodice, available in ivory.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "chiffon"
+      },
+      {
+        "start": 20,
+        "end": 33,
+        "label": "CATEGORY",
+        "text": "evening dress"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "SILHOUETTE",
+        "text": "A line silhouette"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "NECKLINE",
+        "text": "V neckline"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "label": "SLEEVE",
+        "text": "long sleeves"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "label": "EMBELLISHMENT",
+        "text": "beaded bodice"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "COLOR",
+        "text": "ivory"
+      }
+    ]
+  },
+  {
+    "text": "Mini satin bridesmaid dress with mermaid silhouette, sweetheart neckline, cap sleeves, floral embroidery, available in champagne.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "satin"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "label": "CATEGORY",
+        "text": "bridesmaid dress"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "mermaid silhouette"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "label": "NECKLINE",
+        "text": "sweetheart neckline"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "label": "SLEEVE",
+        "text": "cap sleeves"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "EMBELLISHMENT",
+        "text": "floral embroidery"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "label": "COLOR",
+        "text": "champagne"
+      }
+    ]
+  },
+  {
+    "text": "Midi lace wedding dress with ball gown silhouette, halter neckline, flutter sleeves, pleated waist, available in burgundy.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "lace"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "wedding dress"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "SILHOUETTE",
+        "text": "ball gown silhouette"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "label": "NECKLINE",
+        "text": "halter neckline"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "label": "SLEEVE",
+        "text": "flutter sleeves"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "label": "EMBELLISHMENT",
+        "text": "pleated waist"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "label": "COLOR",
+        "text": "burgundy"
+      }
+    ]
+  },
+  {
+    "text": "Maxi tulle cocktail dress with sheath silhouette, boat neckline, puff sleeves, ruffle hem, available in royal blue.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "FABRIC",
+        "text": "tulle"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "label": "CATEGORY",
+        "text": "cocktail dress"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SILHOUETTE",
+        "text": "sheath silhouette"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "label": "NECKLINE",
+        "text": "boat neckline"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "SLEEVE",
+        "text": "puff sleeves"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "ruffle hem"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "label": "COLOR",
+        "text": "royal blue"
+      }
+    ]
+  },
+  {
+    "text": "Floor length velvet prom gown with fit and flare silhouette, square neckline, short sleeves, sequined bodice, available in blush pink.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "LENGTH",
+        "text": "Floor length"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "FABRIC",
+        "text": "velvet"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "CATEGORY",
+        "text": "prom gown"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "label": "SILHOUETTE",
+        "text": "fit and flare silhouette"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "square neckline"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "label": "SLEEVE",
+        "text": "short sleeves"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "sequined bodice"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "label": "COLOR",
+        "text": "blush pink"
+      }
+    ]
+  },
+  {
+    "text": "Tea length crepe formal gown with column silhouette, illusion neckline, three quarter sleeves, corset bodice, available in silver.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "LENGTH",
+        "text": "Tea length"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "FABRIC",
+        "text": "crepe"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "label": "CATEGORY",
+        "text": "formal gown"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "label": "SILHOUETTE",
+        "text": "column silhouette"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "illusion neckline"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "label": "SLEEVE",
+        "text": "three quarter sleeves"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "label": "EMBELLISHMENT",
+        "text": "corset bodice"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "label": "COLOR",
+        "text": "silver"
+      }
+    ]
+  },
+  {
+    "text": "Knee length jersey party dress with empire silhouette, off shoulder neckline, sleeveless, side slit, available in gold.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "LENGTH",
+        "text": "Knee length"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "label": "FABRIC",
+        "text": "jersey"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "label": "CATEGORY",
+        "text": "party dress"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "label": "SILHOUETTE",
+        "text": "empire silhouette"
+      },
+      {
+        "start": 55,
+        "end": 76,
+        "label": "NECKLINE",
+        "text": "off shoulder neckline"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "sleeveless"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "side slit"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "label": "COLOR",
+        "text": "gold"
+      }
+    ]
+  },
+  {
+    "text": "Mini organza maxi dress with bodycon silhouette, one shoulder neckline, spaghetti straps, open back, available in red.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Mini"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "label": "FABRIC",
+        "text": "organza"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "label": "CATEGORY",
+        "text": "maxi dress"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "label": "SILHOUETTE",
+        "text": "bodycon silhouette"
+      },
+      {
+        "start": 49,
+        "end": 70,
+        "label": "NECKLINE",
+        "text": "one shoulder neckline"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "SLEEVE",
+        "text": "spaghetti straps"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "label": "EMBELLISHMENT",
+        "text": "open back"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "label": "COLOR",
+        "text": "red"
+      }
+    ]
+  },
+  {
+    "text": "Midi silk midi dress with princess silhouette, scoop neckline, bell sleeves, feather trim, available in lavender.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Midi"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "label": "FABRIC",
+        "text": "silk"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "label": "CATEGORY",
+        "text": "midi dress"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "label": "SILHOUETTE",
+        "text": "princess silhouette"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "label": "NECKLINE",
+        "text": "scoop neckline"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "label": "SLEEVE",
+        "text": "bell sleeves"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "EMBELLISHMENT",
+        "text": "feather trim"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "label": "COLOR",
+        "text": "lavender"
+      }
+    ]
+  },
+  {
+    "text": "Maxi georgette gown with trumpet silhouette, high neckline, bishop sleeves, bow detail, available in teal.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "LENGTH",
+        "text": "Maxi"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "label": "FABRIC",
+        "text": "georgette"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "label": "CATEGORY",
+        "text": "gown"
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SILHOUETTE",
+        "text": "trumpet silhouette"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "NECKLINE",
+        "text": "high neckline"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "label": "SLEEVE",
+        "text": "bishop sleeves"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "EMBELLISHMENT",
+        "text": "bow detail"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "label": "COLOR",
+        "text": "teal"
+      }
+    ]
+  }
+]
